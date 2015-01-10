@@ -12,4 +12,3 @@ cpuaff aims to eventually be completely header-only for easy integration into a 
 
 ## Licensing
 cpuaff is distributed under the [New BSD](http://opensource.org/licenses/BSD-3-Clause) (or BSD 3-Clause) license.
-cpuaff is 
